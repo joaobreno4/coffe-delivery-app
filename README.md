@@ -1,4 +1,4 @@
-# ☕ Coffee Delivery
+# Coffee Delivery
 
 Aplicação de e-commerce para pedido de cafés especiais, desenvolvida com React + TypeScript + Styled Components.
 
@@ -6,7 +6,7 @@ Aplicação de e-commerce para pedido de cafés especiais, desenvolvida com Reac
 
 ---
 
-## 🚀 Tecnologias
+## Tecnologias
 
 | Camada | Tecnologia |
 |---|---|
@@ -20,7 +20,7 @@ Aplicação de e-commerce para pedido de cafés especiais, desenvolvida com Reac
 
 ---
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Catálogo de cafés** — 9 variações com tags, descrição e preço
 - **Carrinho global** — adicionar, remover, alterar quantidade, persistência no LocalStorage
@@ -31,7 +31,7 @@ Aplicação de e-commerce para pedido de cafés especiais, desenvolvida com Reac
 
 ---
 
-## 🎨 Design System
+## Design System
 
 O projeto utiliza um sistema de tokens de cor centralizado em `src/styles/themes/`:
 
@@ -44,7 +44,7 @@ Tokens disponíveis: `brand-purple`, `brand-yellow` (e variantes `dark`/`light`)
 
 ---
 
-## 🗂️ Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 src/
@@ -84,7 +84,7 @@ src/
 
 ---
 
-## ⚙️ Como rodar
+## Como rodar
 
 ```bash
 # Instalar dependências
@@ -102,7 +102,7 @@ npm run preview
 
 ---
 
-## 🔄 Fluxo da Aplicação
+## Fluxo da Aplicação
 
 ```
 Home (catálogo)
@@ -121,7 +121,7 @@ Home
 
 ---
 
-## 🌙 Dark Mode
+## Dark Mode
 
 O tema é gerenciado pelo `ThemeModeContext` e persiste no LocalStorage com a chave `@coffee-delivery:theme-1.0.0`. O botão de alternância fica no Header (ícone `Moon` / `Sun`).
 
@@ -137,7 +137,7 @@ BrowserRouter
 
 ---
 
-## 📋 Regras de Arquitetura
+## Regras de Arquitetura
 
 - **Sem `any`** — tipagem estrita em todo o projeto
 - **`import type`** obrigatório para imports exclusivos de tipos (`verbatimModuleSyntax: true`)
@@ -150,3 +150,5 @@ BrowserRouter
 ## 📄 Licença
 
 MIT
+
+Criado por João Breno
