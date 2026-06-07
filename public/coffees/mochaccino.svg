@@ -1,0 +1,18 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Pires -->
+  <ellipse cx="60" cy="100" rx="42" ry="8" fill="#272221" opacity="0.3"/>
+  <!-- Xícara corpo -->
+  <path d="M24 58 Q24 96 60 96 Q96 96 96 58 Z" fill="#272221"/>
+  <!-- Líquido -->
+  <path d="M30 66 Q30 90 60 90 Q90 90 90 66 Z" fill="#403937"/>
+  <!-- Borda superior -->
+  <rect x="22" y="52" width="76" height="10" rx="5" fill="#272221"/>
+  <!-- Alça -->
+  <path d="M96 60 Q114 60 114 72 Q114 84 96 84" stroke="#272221" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- Vapor 1 -->
+  <path d="M44 44 Q46 36 44 28" stroke="#8047F8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Vapor 2 -->
+  <path d="M60 40 Q62 32 60 24" stroke="#8047F8" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- Vapor 3 -->
+  <path d="M76 44 Q78 36 76 28" stroke="#8047F8" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
